@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797610505|4515121';
+const CACHE_VERSION = '1797653311|4052462';
 /** @type {string} */
 const CACHE_PREFIX = 'Survivor MVP-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
